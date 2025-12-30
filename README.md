@@ -2,6 +2,8 @@
 
 Production-grade reference for multi-GPU/multi-node training with fault-aware restarts, checkpoint recovery, profiling, and Kubernetes deployment. Target Python 3.10+.
 
+![Architecture Diagram](dlts_arch.jpeg)
+
 ## Quickstart (single GPU)
 ```bash
 pip install -e .
